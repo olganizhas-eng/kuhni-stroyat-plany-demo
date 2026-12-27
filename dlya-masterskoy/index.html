@@ -11,12 +11,12 @@
     <meta property="og:description" content="Покажите клиенту кухню по вашим ценам. Посмотрите пример заявки, сравните стоимость внедрения и аренды." />
     <meta property="og:image" content="https://olganizhas-eng.github.io/kuhni-stroyat-plany-demo/landing/workshop/kashemir.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#f9f7f2" />
+    <meta name="theme-color" content="#142e29" />
     <link rel="icon" type="image/svg+xml" href="/kuhni-stroyat-plany-demo/favicon.svg" />
-    <script type="module" crossorigin src="/kuhni-stroyat-plany-demo/assets/masterskaya-BPCihPMp.js"></script>
+    <script type="module" crossorigin src="/kuhni-stroyat-plany-demo/assets/masterskaya-CHu7mthK.js"></script>
     <link rel="modulepreload" crossorigin href="/kuhni-stroyat-plany-demo/assets/modulepreload-polyfill-P2Xu9kJm.js">
     <link rel="modulepreload" crossorigin href="/kuhni-stroyat-plany-demo/assets/specText-D17LdSPV.js">
-    <link rel="stylesheet" crossorigin href="/kuhni-stroyat-plany-demo/assets/masterskaya-F9uK-Hso.css">
+    <link rel="stylesheet" crossorigin href="/kuhni-stroyat-plany-demo/assets/masterskaya-DFXoCtkF.css">
   <link rel="canonical" href="https://olganizhas-eng.github.io/kuhni-stroyat-plany-demo/dlya-masterskoy/" /><meta property="og:url" content="https://olganizhas-eng.github.io/kuhni-stroyat-plany-demo/dlya-masterskoy/" />  <script>
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
     for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
@@ -37,302 +37,323 @@
           Кухни строят планы
         </a>
         <nav aria-label="Для мастерской">
-          <a href="#inbox">Заявка</a><a href="#tariffs">Тарифы</a><a href="#rent">Аренда</a><a href="#payback">Окупаемость</a><a href="#faq">Вопросы</a>
+          <a href="#inbox">Пример заявки</a>
+          <a href="#tariffs">Тарифы</a>
+          <a href="#payback">Окупаемость</a>
+          <a href="#faq">Вопросы</a>
         </nav>
-        <a class="btn plain" data-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir" target="_blank" rel="noopener">Открыть демо <span aria-hidden="true">↗</span></a>
+        <a class="nav-contact" href="#contact">Связаться <span aria-hidden="true">↘</span></a>
       </div>
     </header>
     <main id="main" tabindex="-1">
-      <section class="wrap cover" aria-labelledby="h1">
-        <div class="intro">
-          <p class="kicker">Для мастерских и салонов</p>
-          <h1 id="h1">3D-конфигуратор кухонь <em>для сайта</em></h1>
-          <p class="lead">Клиент собирает кухню и видит расчёт по вашему прайсу. Менеджер получает в Telegram размеры, состав, цену и ссылку на 3D-проект.</p>
-          <div class="offer">
-            <span>Внедрение с приёмом заявок</span>
-            <p><b>от 190&nbsp;000&nbsp;₽</b> <span>от 3 недель</span></p>
-            <a id="to-basic" href="#rent">Первый год с сервером от 203&nbsp;400&nbsp;₽</a>
+      <section class="hero" aria-labelledby="h1">
+        <div class="wrap cover">
+          <div class="intro">
+            <p class="kicker">Для мебельных мастерских</p>
+            <h1 id="h1">3D-конфигуратор<br>кухонь <em>для сайта</em></h1>
+            <p class="lead">Клиент собирает кухню и видит цену по вашему прайсу. Вам в Telegram приходят размеры, расчёт и ссылка на 3D&#8209;проект.</p>
+            <div class="actions">
+              <a class="btn light" data-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir" target="_blank" rel="noopener">Открыть демо <span aria-hidden="true">↗</span></a>
+              <a class="btn ghost" href="#contact">Обсудить внедрение</a>
+            </div>
+            <div class="quick">
+              <a href="#showcase">Витрина <strong>от 110&nbsp;000&nbsp;₽ <span aria-hidden="true">↓</span></strong></a>
+              <a href="#basic">С заявками в Telegram <strong>от 190&nbsp;000&nbsp;₽ <span aria-hidden="true">↓</span></strong></a>
+            </div>
           </div>
-          <div class="actions">
-            <a class="btn primary" href="#inbox">Посмотреть заявку <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#contact">Обсудить мой прайс</a>
-          </div>
+          <figure class="showroom">
+            <div class="picture">
+              <img id="example-img" src="/kuhni-stroyat-plany-demo/landing/workshop/kashemir.jpg" alt="Угловая кухня в отделке «Кашемир и дуб»" width="1560" height="1110" fetchpriority="high">
+              <button type="button" id="angle" aria-pressed="false" title="Переключить крупный и общий план" aria-controls="example-img">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/><circle cx="12" cy="12" r="4"/></svg>Общий план
+              </button>
+              <a class="tour" data-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir" target="_blank" rel="noopener" aria-label="Открыть выбранную кухню в 3D в новой вкладке">↗</a>
+              <div class="scene-data" aria-live="polite" aria-atomic="true">
+                <div><span>Угловая кухня · 3 × 2,4 м</span><strong data-finish>Кашемир и дуб</strong></div>
+                <div><span>До замера</span><b data-amount>384&nbsp;302&nbsp;₽</b></div>
+              </div>
+            </div>
+            <figcaption class="swatches" role="group" aria-label="Отделка кухни">
+              <button type="button" data-look="kashemir" aria-pressed="true"><i></i>Кашемир и дуб</button>
+              <button type="button" data-look="moloko" aria-pressed="false"><i></i>Молоко и шалфей</button>
+              <button type="button" data-look="grafit" aria-pressed="false"><i></i>Графит и орех</button>
+            </figcaption>
+          </figure>
         </div>
-        <figure class="showroom">
-          <div class="picture">
-            <img id="example-img" src="/kuhni-stroyat-plany-demo/landing/workshop/kashemir.jpg" width="1560" height="1110" fetchpriority="high" alt="Угловая кухня из конфигуратора, кашемировые фасады и дуб" />
-            <span class="measure">Угловая &nbsp;·&nbsp; 3 × 2,4 м</span>
-            <a class="tour" aria-label="Открыть эту кухню в 3D в новой вкладке" data-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir" target="_blank" rel="noopener">
-              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round"><path d="M2 7 12 1.5 22 7v10L12 22.5 2 17zM2 7l10 5.5L22 7m-10 5.5v10"/></svg>
-              Открыть в 3D
-            </a>
-          </div>
-          <figcaption>
-            <div class="swatches" role="group" aria-label="Фасады в примере заявки">
-              <button type="button" data-look="kashemir" aria-label="Кашемир и дуб" title="Кашемир и дуб" aria-pressed="true"></button>
-              <button type="button" data-look="moloko" aria-label="Молоко и шалфей" title="Молоко и шалфей" aria-pressed="false"></button>
-              <button type="button" data-look="grafit" aria-label="Графит и орех" title="Графит и орех" aria-pressed="false"></button>
-            </div>
-            <div class="scene-data" aria-live="polite" aria-atomic="true">
-              <span>Смените фасады<b data-finish>Кашемир и дуб</b></span>
-              <span>Цена кухни до замера<b data-amount>384&nbsp;302&nbsp;₽</b></span>
-            </div>
-          </figcaption>
-        </figure>
       </section>
-      <div class="example-band">
-        <details id="inbox" class="wrap inbox" open>
-          <summary><span>Как выглядит заявка</span><span class="minor">Пример для этой кухни</span></summary>
-          <div class="example-layout">
-            <article class="receipt" aria-label="Пример заявки менеджеру">
-              <div class="slip-top"><span><i></i> Новая заявка</span><span>Пример · Telegram</span></div>
-              <h2>Анна · Угловая кухня</h2>
-              <p class="remark">«Позвоните, пожалуйста, после 18 часов»</p>
+      <ul class="benefits">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M9 9v11M5 6.5h1m2 0h1"/></svg>На вашем сайте</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="15" height="13" rx="2"/><rect x="14" y="9" width="8" height="12" rx="1.5" fill="var(--sage)"/><path d="M8 16v4M5 20h6m6-1.5h2"/></svg>На телефоне и компьютере</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="2" width="7" height="20" rx="2"/><path d="M10 8l5-5 5 5-10 10M14 14h8v8H7M3 8h7M3 13h7M6 18h1"/></svg>Ваши декоры и цены</li>
+      </ul>
+      <section class="wrap section showcase" id="inbox" aria-labelledby="inbox-h">
+        <div class="guide">
+          <p class="kicker">Для мастерской</p>
+          <h2 id="inbox-h">Что увидит <em>менеджер</em></h2>
+          <div class="switch" role="group" aria-label="Примеры для мастерской">
+            <button type="button" data-view="request" aria-controls="request" aria-pressed="true">Заявка</button>
+            <button type="button" data-view="estimate" aria-controls="estimate" aria-pressed="false">Смета</button>
+            <button type="button" data-view="desk" aria-controls="desk" aria-pressed="false">Панель</button>
+          </div>
+          <div class="caption" aria-live="polite">
+            <p data-caption="request">На тарифе «Базовый» менеджер открывает проект из Telegram и договаривается о замере.</p>
+            <p data-caption="estimate" hidden>Клиент сравнивает три комплектации одной кухни. В «Витрине» он сам пересылает вам выбранный проект.</p>
+            <p data-caption="desk" hidden>В «Расширенном» вы ведёте заявки и меняете цены. Попробуйте обновить ставку. В полученной заявке сумма сохранится.</p>
+          </div>
+          <label for="example-choice">Проект из демо</label>
+          <select id="example-choice">
+            <option value="kashemir">Кашемир и дуб</option><option value="moloko">Молоко и шалфей</option><option value="grafit">Графит и орех</option>
+          </select>
+          <details class="recipe">
+            <summary>Состав кухни по стенам</summary>
+            <div id="example-runs"></div>
+            <p>Угол занимает 600 мм второй стены. Техника, мойка и смеситель в расчёт мебели не входят.</p>
+          </details>
+        </div>
+        <div class="stage">
+          <article class="preview message" id="request" aria-label="Пример заявки из Telegram">
+            <div class="device-head">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 2 11l7 3 3 7 10-18Zm0 0L9 14"/></svg>
+              <div><strong>Новая заявка</strong><small>Пример сообщения в Telegram</small></div>
+            </div>
+            <div class="sheet">
+              <div class="order-title">
+                <img id="example-thumb" src="/kuhni-stroyat-plany-demo/landing/workshop/kashemir.jpg" alt="" width="72" height="58" loading="lazy">
+                <div><b>Угловая кухня</b><small>3 000 × 2 400 мм</small></div>
+              </div>
               <dl>
-                <div><dt>Стены</dt><dd>3 000 × 2 400 мм</dd></div>
                 <div><dt>Фасады</dt><dd data-finish>Кашемир и дуб</dd></div>
                 <div><dt>Столешница</dt><dd id="example-top">Мрамор Calacatta Gold</dd></div>
-                <div><dt>Комплектация</dt><dd>Оптимум</dd></div>
+                <div><dt>До замера</dt><dd data-amount>384&nbsp;302&nbsp;₽</dd></div>
               </dl>
-              <details class="recipe"><summary>Состав по стенам в миллиметрах</summary>
-                <div id="example-runs"><p>Основная стена 3 000 мм. Угловой шкаф 1 000, под мойку 600, под посудомойку 600, карго 200, под варочную панель 600.</p><p>Левое крыло 1 800 мм. Ящики 600, пенал под технику 600, встроенный холодильник 600.</p></div>
-                <p>Из 2 400 мм крыла 600 мм занимает угол. Размеры нужно проверить на замере.</p>
-              </details>
-              <details class="recipe" id="estimate"><summary>Три расчёта для покупателя</summary>
-                <dl>
-                  <div><dt>Базовый</dt><dd id="example-base"></dd></div>
-                  <div><dt>Оптимум</dt><dd data-amount>384&nbsp;302&nbsp;₽</dd></div>
-                  <div><dt>Премиум</dt><dd id="example-premium"></dd></div>
-                </dl>
-                <p>Размеры те же. Меняются материалы, фурнитура и наполнение. Анна выбрала «Оптимум».</p>
-              </details>
-              <div class="slip-bottom"><span>До замера <b data-amount>384&nbsp;302&nbsp;₽</b></span><a data-project class="text-link" href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir" target="_blank" rel="noopener">Открыть проект ↗</a></div>
-              <p class="note">Техника, мойка и смеситель в стоимость мебели не входят.</p>
-            </article>
-            <div class="path">
-              <div><span>01</span><p><strong>Клиент подбирает кухню</strong>Указывает длину стен, меняет шкафы и материалы. Сравнивает три комплектации и выбирает подходящую по бюджету.</p></div>
-              <div><span>02</span><p><strong>Сервер проверяет сумму</strong>Пересчитывает стоимость по прайсу мастерской с учётом скидки и сохраняет заявку. Если мессенджер недоступен, отправку можно повторить.</p></div>
-              <div><span>03</span><p><strong>Менеджер открывает проект</strong>Видит, что уже выбрал клиент. Можно обсудить изменения, уточнить бюджет и договориться о замере.</p></div>
-              <p class="note">Так работают «Базовый» и старшие тарифы. Пример вымышленный. Демо не отправляет заявки.</p>
+              <p>Анна · «Позвоните после 18 часов»</p>
+              <a class="project-link" data-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir" target="_blank" rel="noopener">Открыть проект в 3D ↗</a>
             </div>
-          </div>
-        </details>
-      </div>
-      <section class="wrap section" id="tariffs" aria-labelledby="t-h">
-        <p class="kicker">Внедрение под ваш каталог</p>
-        <h2 id="t-h">Какой тариф подойдёт</h2>
-        <p class="sub">Для автоматического приёма заявок начните с «Базового». Если клиент будет пересылать проект сам, достаточно «Витрины».</p>
-        <div class="plans">
-          <article class="plan featured">
-            <p class="plan-task">Автоматические заявки</p>
-            <h3>Базовый</h3>
-            <p class="plan-price">от 190&nbsp;000&nbsp;₽</p>
-            <p class="plan-time">Запуск от 3 недель</p>
-            <ul class="ticks">
-              <li>До 40 декоров</li>
-              <li>Заявка приходит в Telegram</li>
-              <li>Цены обновляю я по вашей таблице</li>
-              <li>Статусы ведёте отдельно</li>
-            </ul>
-            <p class="year">Первый год от <b>203&nbsp;400&nbsp;₽</b></p>
-            <a class="btn primary" data-plan="Базовый" href="#contact">Обсудить «Базовый»</a>
-            <details><summary>Что входит<span class="sr"> в тариф «Базовый»</span></summary>
-              <p>Все возможности «Витрины» и встраивание в сайт на Tilda, WordPress или другой платформе.</p>
-              <p>Сервер проверяет цену и промокод, хранит обращения и повторяет доставку уведомлений при сбое. При изменениях предусмотрена вечерняя копия заявок для Excel.</p>
-              <p>Можно подключить MAX при наличии подходящей учётной записи мастерской. Условия согласуем перед запуском.</p>
-              <p>Редактирование цен по вашей таблице от 2 000 ₽ за правку или в рамках поддержки. Спецификация для цеха подключается отдельно за 25 000 ₽.</p>
-            </details>
           </article>
-          <article class="plan">
-            <p class="plan-task">Расчёт на сайте</p>
-            <h3>Витрина</h3>
-            <p class="plan-price">от 110&nbsp;000&nbsp;₽</p>
-            <p class="plan-time">Запуск от 2 недель</p>
-            <ul class="ticks">
-              <li>До 20 декоров</li>
-              <li>Проект пересылает покупатель</li>
-              <li>Цены обновляю я по вашей таблице</li>
-              <li>Без отдельного сервера и панели</li>
-            </ul>
-            <p class="year">Первый год от <b>110&nbsp;000&nbsp;₽</b></p>
-            <a class="btn plain" data-plan="Витрина" href="#contact">Обсудить «Витрину»</a>
-            <details><summary>Что входит<span class="sr"> в тариф «Витрина»</span></summary>
-              <p>Четыре планировки, размеры, автоподбор и ручная расстановка шкафов. Техника, декоры, освещение и ракурсы в 3D.</p>
-              <p>Три комплектации по вашим ставкам, опции, сравнение вариантов, смета для печати и ссылка на проект.</p>
-              <p>Ваш логотип, цвета, контакты и кнопки связи. Заявки автоматически не поступают и не хранятся. Понадобится обычный хостинг сайта.</p>
-              <p>При переходе на следующий тариф в течение трёх месяцев зачту уже оплаченную сумму. Разовая правка каталога от 2 000 ₽.</p>
-              <p>При покупке лицензия бессрочная для одной мастерской на одном сайте.</p>
-              <a class="text-link" href="#estimate">Сравнить три расчёта</a>
-            </details>
+          <article class="preview paper" id="estimate" aria-label="Пример расчёта кухни" hidden>
+            <p class="kicker">До замера</p>
+            <h3>Угловая кухня</h3>
+            <p>3 × 2,4 м · <span data-finish>Кашемир и дуб</span></p>
+            <dl>
+              <div><dt>Базовый</dt><dd id="example-base"></dd></div>
+              <div class="highlight"><dt>Оптимум</dt><dd data-amount>384&nbsp;302&nbsp;₽</dd></div>
+              <div><dt>Премиум</dt><dd id="example-premium"></dd></div>
+            </dl>
+            <p class="note">Меняются материалы, фурнитура и наполнение. Техника и сантехника в цену не входят.</p>
           </article>
-          <article class="plan">
-            <p class="plan-task">Управление в мастерской</p>
-            <h3>Расширенный</h3>
-            <p class="plan-price">от 340&nbsp;000&nbsp;₽</p>
-            <p class="plan-time">Запуск от 5 недель</p>
-            <ul class="ticks">
-              <li>До 80 декоров</li>
-              <li>Уведомления и список заявок</li>
-              <li>Вы обновляете каталог и цены</li>
-              <li>Статусы и спецификация для цеха</li>
-            </ul>
-            <p class="year">Первый год от <b>353&nbsp;400&nbsp;₽</b></p>
-            <a class="btn plain" data-plan="Расширенный" href="#contact">Обсудить «Расширенный»</a>
-            <details><summary>Что входит<span class="sr"> в тариф «Расширенный»</span></summary>
-              <p>Включает возможности «Базового». При внедрении добавлю редактор каталога. В демо цены и наличие меняются только на этом устройстве.</p>
-              <p>Поиск, статусы и просроченные обращения. Из заявки можно получить список модулей и предварительную спецификацию для цеха.</p>
-              <p>Два способа расчёта цены с переключением, ваши ширины и типы шкафов, готовые сочетания цветов от дизайнера. Свыше 80 декоров — по договорённости.</p>
-              <a class="text-link" href="#desk">Попробовать панель</a>
-            </details>
-          </article>
-          <article class="plan">
-            <p class="plan-task">Сайт и интеграции</p>
-            <h3>Под ключ</h3>
-            <p class="plan-price">от 480&nbsp;000&nbsp;₽</p>
-            <p class="plan-time">Запуск от 8 недель</p>
-            <ul class="ticks">
-              <li>Объём каталога по заданию</li>
-              <li>Передача заявок в вашу CRM</li>
-              <li>Управление ценами по заданию</li>
-              <li>Фирменный интерьер и сайт</li>
-            </ul>
-            <p class="year">Первый год от <b>493&nbsp;400&nbsp;₽</b></p>
-            <a class="btn plain" data-plan="Под ключ" href="#contact">Обсудить «Под ключ»</a>
-            <details><summary>Что входит<span class="sr"> в тариф «Под ключ»</span></summary>
-              <p>Возможности «Расширенного», сайт с работами студии, отзывами и контактами, 3D-интерьер по вашим фото.</p>
-              <p>Пример задачи для оценки — передать из заявки контакт, сумму и ссылку на кухню в amoCRM или Битрикс24.</p>
-              <p>Обмен с 1С настраиваем вместе с вашим программистом. Уточним поля, направление обмена, доступы и оценим сложные сценарии отдельно. Итоговая цена и перечень работ зависят от задания.</p>
-            </details>
+          <article class="preview paper" id="desk" aria-label="Пример панели мастерской" hidden>
+            <h3>Панель мастерской</h3>
+            <label for="demo-status">Анна · заявка на <strong data-amount>384&nbsp;302&nbsp;₽</strong></label>
+            <select id="demo-status"><option>Новая</option><option>Связались</option><option>На замере</option></select>
+            <p role="status" id="next-action"></p>
+            <p id="sample-top"></p>
+            <label class="check"><input type="checkbox" id="raise-rate">Добавить 1 000 ₽ за метр</label>
+            <p role="status" id="new-price"></p>
+            <small>Это пример. Изменения не сохраняются.</small>
           </article>
         </div>
-        <p class="note">В первом году учтены внедрение и минимальные расходы на сервер, если он нужен. Поддержка по желанию. Все цены стартовые. Состав, стоимость и сроки фиксируем в договоре.</p>
-        <details class="extras" id="desk"><summary>Как мастерская меняет цены и статусы в «Расширенном»</summary>
-          <p>Измените ставку за метр столешницы и этап работы с Анной. Эти изменения видны только здесь, до перезагрузки страницы.</p>
-          <div class="desk-grid">
-            <div>
-              <h3>Обновить прайс</h3>
-              <p id="sample-top"></p>
-              <label class="check"><input type="checkbox" id="raise-rate">Повысить цену на 1 000 ₽ за метр</label>
-              <p role="status" id="new-price"></p>
-            </div>
-            <div>
-              <h3>Отметить звонок</h3>
-              <label for="demo-status">Анна · заявка на <strong data-amount>384&nbsp;302&nbsp;₽</strong></label>
-              <select id="demo-status"><option>Новая</option><option>Связались</option><option>На замере</option></select>
-              <p role="status" id="next-action"></p>
-            </div>
-          </div>
-          <p>Цена в полученной заявке сохранится. Новая ставка будет действовать для следующих расчётов. Рабочий редактор каталога настрою при внедрении.</p>
-        </details>
-        <details class="extras"><summary>Дополнения и стоимость поддержки</summary>
-          <dl>
-            <div><dt>Дополнительный декор сверх лимита</dt><dd>800 ₽ за декор</dd></div>
-            <div><dt>До шести сочетаний фасадов от дизайнера</dt><dd>10 000 ₽</dd></div>
-            <div><dt>Второй способ расчёта для «Витрины» и «Базового»</dt><dd>15 000 ₽</dd></div>
-            <div><dt>Нестандартные ширины и типы шкафов для двух первых тарифов</dt><dd>20 000 ₽</dd></div>
-            <div><dt>Список деталей и спецификация для цеха к «Базовому»</dt><dd>25 000 ₽</dd></div>
-            <div><dt>Поддержка, до двух часов в месяц</dt><dd>3 000 ₽ в месяц</dd></div>
-          </dl>
-          <p>В поддержку входят консультации, помощь с заявками и небольшие изменения по вашей таблице. Неиспользованное время на следующий месяц не переносится. Дополнительные работы согласуем заранее.</p>
-        </details>
       </section>
-      <section class="price-band" id="rent" aria-labelledby="rent-h">
-        <div class="wrap section pricing">
-          <div>
-            <p class="kicker">Покупка или аренда</p>
-            <h2 id="rent-h">Сколько стоит первый год</h2>
-            <p class="sub">Сравните расходы за 12 месяцев. В аренду входят настройка по вашему прайсу и до двух часов поддержки в месяц. При покупке поддержку можно подключить отдельно.</p>
-            <fieldset class="segmented"><legend class="sr">Тариф для сравнения</legend>
-              <button type="button" data-rent="basic" aria-pressed="true">Базовый</button>
-              <button type="button" data-rent="showcase" aria-pressed="false">Витрина</button>
-            </fieldset>
-            <p class="explain" id="annual-detail">Взнос 45 000 ₽ и 9 000 ₽ в месяц. Для приёма заявок нужен сервер. В расчёт включены настройка за 5 000 ₽ и хостинг от 700 ₽ в месяц.</p>
+      <section class="tariff-band" id="tariffs" aria-labelledby="t-h">
+        <div class="wrap section">
+          <div class="price-head">
+            <div>
+              <p class="kicker">Тарифы</p>
+              <h2 id="t-h">Покупка <em>или аренда</em></h2>
+            </div>
+            <div class="switch" role="group" aria-label="Способ оплаты">
+              <button type="button" data-mode="buy" aria-pressed="true">Покупка</button>
+              <button type="button" data-mode="lease" aria-pressed="false">Аренда</button>
+            </div>
           </div>
-          <div class="bill" aria-live="polite" aria-atomic="true">
-            <h3 id="annual-title">«Базовый» за 12 месяцев</h3>
+          <div aria-live="polite" class="price-intro">
+            <p data-offer="buy">Бессрочная лицензия на один сайт. Оплата в три этапа.</p>
+            <p data-offer="lease" hidden>От 6 месяцев. Поддержка до двух часов в месяц включена. Можно выкупить в любой момент.</p>
+          </div>
+          <div class="plans">
+            <article class="plan" id="showcase">
+              <h3>Витрина</h3>
+              <p>Клиент сам пересылает проект.</p>
+              <div data-offer="buy">
+                <div class="plan-price">от 110&nbsp;000&nbsp;₽</div>
+                <p class="plan-time">Запуск от 2 недель</p>
+              </div>
+              <div data-offer="lease" hidden>
+                <div class="plan-price">5&nbsp;000&nbsp;₽ <small>/ месяц</small></div>
+                <p class="plan-time">Взнос 25&nbsp;000&nbsp;₽ · за 6 месяцев 55&nbsp;000&nbsp;₽</p>
+              </div>
+              <ul class="ticks">
+                <li>До 20 декоров</li><li>Три комплектации и смета</li><li>Цены обновляю я</li>
+              </ul>
+              <p class="year">Первый год <b data-offer="buy">от 110&nbsp;000&nbsp;₽</b><b data-offer="lease" hidden>85&nbsp;000&nbsp;₽</b></p>
+              <details><summary>Что входит<span class="sr"> в «Витрину»</span></summary>
+                <p>Четыре формы кухни, расстановка шкафов, расчёт по вашему прайсу. Логотип, контакты и ссылка на 3D-проект.</p>
+                <p>Без хранения заявок и отдельного сервера. Правки каталога от 2 000 ₽ или в рамках поддержки.</p>
+                <p data-offer="buy">При переходе на старший тариф в течение трёх месяцев зачту оплаченную сумму.</p>
+                <a href="#estimate" class="text-link">Посмотреть смету</a>
+              </details>
+              <a class="btn plain" data-plan="Витрина" href="#contact">Обсудить «Витрину»</a>
+            </article>
+            <article class="plan featured" id="basic">
+              <h3>Базовый</h3>
+              <p>Заявки приходят в Telegram.</p>
+              <div data-offer="buy">
+                <div class="plan-price">от 190&nbsp;000&nbsp;₽</div>
+                <p class="plan-time">Запуск от 3 недель</p>
+              </div>
+              <div data-offer="lease" hidden>
+                <div class="plan-price">9&nbsp;000&nbsp;₽ <small>/ месяц</small></div>
+                <p class="plan-time">Взнос 45&nbsp;000&nbsp;₽ · за 6 месяцев 99&nbsp;000&nbsp;₽ + сервер</p>
+              </div>
+              <ul class="ticks">
+                <li>До 40 декоров</li><li>Проверка цены и хранение заявок</li><li>Цены обновляю я</li>
+              </ul>
+              <p class="year">Год с сервером <b data-offer="buy">от 203&nbsp;400&nbsp;₽</b><b data-offer="lease" hidden>от 166&nbsp;400&nbsp;₽</b></p>
+              <details><summary>Что входит<span class="sr"> в «Базовый»</span></summary>
+                <p>Всё из «Витрины» и встраивание в сайт. Сервер проверяет расчёт и промокоды, сохраняет заявки и повторяет отправку при сбое.</p>
+                <p>При изменениях предусмотрена вечерняя выгрузка для Excel. MAX можно подключить по согласованию.</p>
+                <p>Статусы ведёте отдельно. Правки каталога от 2 000 ₽ или в рамках поддержки.</p>
+                <a href="#request" class="text-link">Посмотреть заявку</a>
+              </details>
+              <a class="btn light" data-plan="Базовый" href="#contact">Обсудить «Базовый»</a>
+            </article>
+            <article class="plan" id="extended" data-offer="buy">
+              <h3>Расширенный</h3>
+              <p>Вы сами ведёте каталог и заявки.</p>
+              <div>
+                <div class="plan-price">от 340&nbsp;000&nbsp;₽</div>
+                <p class="plan-time">Запуск от 5 недель</p>
+              </div>
+              <ul class="ticks">
+                <li>До 80 декоров</li><li>Редактор цен и статусы заявок</li><li>Спецификация для цеха</li>
+              </ul>
+              <p class="year">Год с сервером <b>от 353&nbsp;400&nbsp;₽</b></p>
+              <details><summary>Что входит<span class="sr"> в «Расширенный»</span></summary>
+                <p>Всё из «Базового», два способа расчёта, нестандартные шкафы и сочетания декоров. Поиск и контроль просроченных заявок.</p>
+                <p>Редактор каталога настрою при внедрении. В демо правки видны только на вашем устройстве.</p>
+                <a class="text-link" href="#desk">Попробовать панель</a>
+              </details>
+              <a class="btn plain" data-plan="Расширенный" href="#contact">Обсудить «Расширенный»</a>
+            </article>
+          </div>
+          <p class="terms-note">В сумму за год с сервером входят настройка за 5&nbsp;000&nbsp;₽ и хостинг от 700&nbsp;₽ в месяц. Домен и хостинг сайта отдельно.</p>
+          <details class="extras" id="turnkey" data-offer="buy">
+            <summary>Сайт под ключ и CRM <span>от 480&nbsp;000&nbsp;₽</span></summary>
+            <p>От 8 недель, первый год с сервером от 493&nbsp;400&nbsp;₽. Включает «Расширенный», сайт с вашими работами и 3D-интерьер по фото.</p>
+            <p>Согласуем передачу данных в CRM. Сложные интеграции оценим отдельно. Обмен с 1С настраиваем с вашим программистом.</p>
+            <a class="text-link" href="#contact" data-plan="Под ключ">Обсудить проект под ключ</a>
+          </details>
+          <details class="extras"><summary>Дополнения и стоимость поддержки</summary>
             <dl>
-              <div><dt>Покупка без поддержки</dt><dd id="buy">203 400 ₽</dd></div>
-              <div><dt>Покупка с поддержкой</dt><dd id="supported">239 400 ₽</dd></div>
-              <div><dt>Аренда без выкупа</dt><dd id="lease">166 400 ₽</dd></div>
-              <div><dt>Аренда с выкупом через год</dt><dd id="bought">257 400 ₽</dd></div>
+              <div><dt>Дополнительный декор сверх лимита</dt><dd>800 ₽ за декор</dd></div>
+              <div><dt>До шести сочетаний фасадов от дизайнера</dt><dd>10 000 ₽</dd></div>
+              <div><dt>Второй способ расчёта для «Витрины» и «Базового»</dt><dd>15 000 ₽</dd></div>
+              <div><dt>Нестандартные ширины и типы шкафов для двух первых тарифов</dt><dd>20 000 ₽</dd></div>
+              <div><dt>Список деталей и спецификация для цеха к «Базовому»</dt><dd>25 000 ₽</dd></div>
+              <div><dt>Поддержка, до двух часов в месяц</dt><dd>3 000 ₽ в месяц</dd></div>
             </dl>
-            <p id="annual-diff">При выкупе через год доплата составит 91 000 ₽. В сумме это на 18 000 ₽ дороже покупки с поддержкой.</p>
-            <a class="text-link" id="rent-contact" data-plan="Базовый" data-lease href="#contact">Обсудить аренду →</a>
-          </div>
-          <details class="terms">
-            <summary>Как считаются сервер, аренда и выкуп</summary>
-            <p>В «Базовом» за год аренды вы заплатите 153 000 ₽ до расходов на сервер. В «Витрине» — 85 000 ₽, отдельный сервер не требуется. Обычный хостинг сайта и домен оплачивает мастерская.</p>
-            <p>Для «Базового», «Расширенного» и «Под ключ» сервер с резервными копиями оплачивается провайдеру. В расчёте заложено 700–1 500 ₽ в месяц. Настройка стоит 5 000 ₽ один раз. Поддержка при покупке обойдётся в 36 000 ₽ за год.</p>
-            <p>Срок аренды от шести месяцев, затем помесячно. Об отказе предупреждаете за 30 дней. В аренду входят поддержка и гарантия. При прекращении аренды без выкупа конфигуратор снимается с сайта, данные остаются у вас.</p>
-            <p>Если продолжать аренду без выкупа, при этих ставках расходы превысят покупку с поддержкой на 25-м месяце для «Базового» и на 43-м для «Витрины».</p>
-            <p>Выкуп возможен в любой момент. Из цены покупки вычитаются стартовый взнос и половина ежемесячных платежей. При минимальных ставках для «Витрины» через год останется 55 000 ₽, для «Базового» — 91 000 ₽.</p>
+            <p>В поддержку входят консультации, помощь с заявками и небольшие изменения по вашей таблице. Неиспользованное время на следующий месяц не переносится. Дополнительные работы согласуем заранее.</p>
+          </details>
+          <details class="extras" id="rent">
+            <summary>Расходы за первый год и выкуп</summary>
+            <div class="pricing">
+              <div>
+                <div class="switch" role="group" aria-label="Тариф для сравнения">
+                  <button type="button" data-rent="basic" aria-pressed="true">Базовый</button>
+                  <button type="button" data-rent="showcase" aria-pressed="false">Витрина</button>
+                </div>
+                <p id="annual-detail"></p>
+                <p>Аренда от полугода, дальше помесячно. Об отказе предупреждаете за 30 дней. При выкупе зачту взнос и половину ежемесячных платежей.</p>
+                <p>Гарантия и поддержка входят в аренду. При отказе без выкупа данные остаются у вас, конфигуратор снимается с сайта.</p>
+              </div>
+              <div class="bill" aria-live="polite" aria-atomic="true">
+                <h3 id="annual-title">«Базовый» за 12 месяцев</h3>
+                <dl>
+                  <div><dt>Покупка без поддержки</dt><dd id="buy">203 400 ₽</dd></div>
+                  <div><dt>Покупка с поддержкой</dt><dd id="supported">239 400 ₽</dd></div>
+                  <div><dt>Аренда без выкупа</dt><dd id="lease">166 400 ₽</dd></div>
+                  <div><dt>Аренда с выкупом через год</dt><dd id="bought">257 400 ₽</dd></div>
+                </dl>
+                <p id="annual-diff"></p>
+                <p id="crossover"></p>
+                <a class="text-link" id="rent-contact" data-plan="Базовый" data-lease href="#contact">Обсудить аренду →</a>
+              </div>
+            </div>
           </details>
         </div>
       </section>
-      <section class="section wrap" id="payback" aria-labelledby="pay-h">
-        <p class="kicker">Калькулятор для мастерской</p>
-        <h2 id="pay-h">Когда окупится «Базовый»</h2>
-        <p class="sub">Оцените два сценария. В первом вы экономите только на переделках. Во втором часть пропущенных обращений приводит к заказам. В полях стоят условные цифры, их можно изменить.</p>
-        <div id="calc" class="calc">
-          <div class="calculator">
-            <p class="alert" id="calc-error" role="alert" hidden></p>
-            <fieldset class="inputs">
-              <legend>Ваши расчёты и обращения</legend>
-<label for="c-count">Расчётов кухни в месяц</label><div class="num"><input required type="number" id="c-count" value="60" step="1" inputmode="numeric" min="0" max="100000" /></div>
-<label for="c-min">Минут на один расчёт</label><div class="num"><input required type="number" id="c-min" value="25" step="1" inputmode="numeric" min="0" max="1440" /></div>
-<label for="c-self">Доля самостоятельных расчётов, %</label><div class="num"><input required type="number" id="c-self" value="50" step="any" inputmode="decimal" min="0" max="100" /></div>
-<label for="c-lost">Пропущено обращений в месяц</label><div class="num"><input required type="number" id="c-lost" value="5" step="1" inputmode="numeric" min="0" max="100000" /></div>
-<label for="c-lost-back">Какой процент из них вернётся</label><div class="num"><input required type="number" id="c-lost-back" value="20" step="any" inputmode="decimal" min="0" max="100" /></div>
-            </fieldset>
-            <label class="check"><input id="cash-time" type="checkbox">Учитывать стоимость свободного времени как экономию</label>
-            <details id="advanced">
-              <summary>Маржа, переделки и другие допущения</summary>
-              <fieldset class="inputs"><legend>Доход с заказов</legend>
-<label for="c-close">Дойдут до договора, %</label><div class="num"><input required type="number" id="c-close" value="10" step="any" inputmode="decimal" min="0" max="100" /></div>
-<label for="c-check">Средний заказ, ₽</label><div class="num"><input required type="number" id="c-check" value="350000" step="1" inputmode="numeric" min="0" max="100000000" /></div>
-<label for="c-margin">Маржа с заказа, %</label><div class="num"><input required type="number" id="c-margin" value="30" step="any" inputmode="decimal" min="0" max="100" /></div>
-<label for="c-share">В «Витрине» сами пришлют проект, %</label><div class="num"><input required type="number" id="c-share" value="0" step="any" inputmode="decimal" min="0" max="100" /></div>
+      <section class="wrap pay-section" id="payback" aria-labelledby="pay-h">
+        <div class="pay-head">
+          <div><p class="kicker">Окупаемость</p><h2 id="pay-h">Когда окупится <em>«Базовый»?</em></h2></div>
+          <button type="button" class="btn dark" aria-expanded="false" aria-controls="pay-body" id="calc-toggle">Посчитать для себя <span aria-hidden="true">↓</span></button>
+        </div>
+        <div id="pay-body" hidden>
+          <p class="sub">Замените цифры примера своими. Сравните экономию на переделках со сценарием, где часть пропущенных обращений приносит заказы.</p>
+          <div id="calc" class="calc">
+            <div class="calculator">
+              <p class="alert" id="calc-error" role="alert" hidden></p>
+              <fieldset class="inputs">
+                <legend>Ваши расчёты и обращения</legend>
+  <label for="c-count">Расчётов кухни в месяц</label><div class="num"><input required type="number" id="c-count" value="60" step="1" inputmode="numeric" min="0" max="100000" /></div>
+  <label for="c-min">Минут на один расчёт</label><div class="num"><input required type="number" id="c-min" value="25" step="1" inputmode="numeric" min="0" max="1440" /></div>
+  <label for="c-self">Доля самостоятельных расчётов, %</label><div class="num"><input required type="number" id="c-self" value="50" step="any" inputmode="decimal" min="0" max="100" /></div>
+  <label for="c-lost">Пропущено обращений в месяц</label><div class="num"><input required type="number" id="c-lost" value="5" step="1" inputmode="numeric" min="0" max="100000" /></div>
+  <label for="c-lost-back">Какой процент из них вернётся</label><div class="num"><input required type="number" id="c-lost-back" value="20" step="any" inputmode="decimal" min="0" max="100" /></div>
               </fieldset>
-              <fieldset class="inputs"><legend>Время и переделки</legend>
-<label for="c-rate">Стоимость часа, ₽</label><div class="num"><input required type="number" id="c-rate" value="500" step="1" inputmode="numeric" min="0" max="1000000" /></div>
-<label for="c-redo">Переделок из-за расчётов за год</label><div class="num"><input required type="number" id="c-redo" value="3" step="1" inputmode="numeric" min="0" max="100000" /></div>
-<label for="c-redo-cost">Расходы на одну переделку, ₽</label><div class="num"><input required type="number" id="c-redo-cost" value="25000" step="1" inputmode="numeric" min="0" max="100000000" /></div>
-<label for="c-redo-share">Можно избежать переделок, %</label><div class="num"><input required type="number" id="c-redo-share" value="30" step="any" inputmode="decimal" min="0" max="100" /></div>
-              </fieldset>
-            </details>
-            <button class="text-link reset" type="button" id="reset-calc">Вернуть пример</button>
-          </div>
-          <div class="calc-out">
-            <div class="result" aria-live="polite" aria-atomic="true">
-              <div><span>Без возврата обращений</span><b id="o-zero">—</b></div>
-              <div><span id="scenario">При возврате 20%</span><b id="o-p2">—</b></div>
+              <label class="check"><input id="cash-time" type="checkbox">Учитывать стоимость свободного времени как экономию</label>
+              <details id="advanced">
+                <summary>Маржа, переделки и другие допущения</summary>
+                <fieldset class="inputs"><legend>Доход с заказов</legend>
+  <label for="c-close">Дойдут до договора, %</label><div class="num"><input required type="number" id="c-close" value="10" step="any" inputmode="decimal" min="0" max="100" /></div>
+  <label for="c-check">Средний заказ, ₽</label><div class="num"><input required type="number" id="c-check" value="350000" step="1" inputmode="numeric" min="0" max="100000000" /></div>
+  <label for="c-margin">Маржа с заказа, %</label><div class="num"><input required type="number" id="c-margin" value="30" step="any" inputmode="decimal" min="0" max="100" /></div>
+  <label for="c-share">В «Витрине» сами пришлют проект, %</label><div class="num"><input required type="number" id="c-share" value="0" step="any" inputmode="decimal" min="0" max="100" /></div>
+                </fieldset>
+                <fieldset class="inputs"><legend>Время и переделки</legend>
+  <label for="c-rate">Стоимость часа, ₽</label><div class="num"><input required type="number" id="c-rate" value="500" step="1" inputmode="numeric" min="0" max="1000000" /></div>
+  <label for="c-redo">Переделок из-за расчётов за год</label><div class="num"><input required type="number" id="c-redo" value="3" step="1" inputmode="numeric" min="0" max="100000" /></div>
+  <label for="c-redo-cost">Расходы на одну переделку, ₽</label><div class="num"><input required type="number" id="c-redo-cost" value="25000" step="1" inputmode="numeric" min="0" max="100000000" /></div>
+  <label for="c-redo-share">Можно избежать переделок, %</label><div class="num"><input required type="number" id="c-redo-share" value="30" step="any" inputmode="decimal" min="0" max="100" /></div>
+                </fieldset>
+              </details>
+              <button class="text-link reset" type="button" id="reset-calc">Вернуть пример</button>
             </div>
-            <dl>
-              <div><dt>Освободится в месяц</dt><dd id="o-hours">—</dd></div>
-              <div><dt>Стоимость времени</dt><dd id="o-time">—</dd></div>
-              <div><dt>Экономия на переделках</dt><dd id="o-redo">—</dd></div>
-              <div><dt>Маржа новых заказов</dt><dd id="o-lost">—</dd></div>
-              <div class="total"><dt id="o-label">За месяц до хостинга</dt><dd id="o-total">—</dd></div>
-            </dl>
-            <p id="o-main"></p>
-            <p class="note">В расчёте «Базового» заложены 190 000 ₽ за внедрение, 5 000 ₽ за настройку и 700 ₽ в месяц за сервер. Дополнительная поддержка не учтена. Это оценка, результат зависит от ваших продаж.</p>
-            <details><summary>Сравнить сроки других тарифов</summary>
-              <dl><div><dt>Витрина</dt><dd id="o-p1">—</dd></div><div><dt>Расширенный</dt><dd id="o-p3">—</dd></div></dl>
-              <p>У «Витрины» нет автоматического приёма обращений. В дополнительных полях можно задать долю клиентов, которые пришлют проект самостоятельно. Исходное значение 0%.</p>
-            </details>
+            <div class="calc-out">
+              <div class="result" aria-live="polite" aria-atomic="true">
+                <div><span>Без возврата обращений</span><b id="o-zero">—</b></div>
+                <div><span id="scenario">При возврате 20%</span><b id="o-p2">—</b></div>
+              </div>
+              <dl>
+                <div><dt>Освободится в месяц</dt><dd id="o-hours">—</dd></div>
+                <div><dt>Стоимость времени</dt><dd id="o-time">—</dd></div>
+                <div><dt>Экономия на переделках</dt><dd id="o-redo">—</dd></div>
+                <div><dt>Маржа новых заказов</dt><dd id="o-lost">—</dd></div>
+                <div class="total"><dt id="o-label">За месяц до хостинга</dt><dd id="o-total">—</dd></div>
+              </dl>
+              <p id="o-main"></p>
+              <p class="note">В расчёте «Базового» заложены 190 000 ₽ за внедрение, 5 000 ₽ за настройку и 700 ₽ в месяц за сервер. Дополнительная поддержка не учтена. Это оценка, результат зависит от ваших продаж.</p>
+              <details><summary>Сравнить сроки других тарифов</summary>
+                <dl><div><dt>Витрина</dt><dd id="o-p1">—</dd></div><div><dt>Расширенный</dt><dd id="o-p3">—</dd></div></dl>
+                <p>У «Витрины» нет автоматического приёма обращений. В дополнительных полях можно задать долю клиентов, которые пришлют проект самостоятельно. Исходное значение 0%.</p>
+              </details>
+            </div>
           </div>
         </div>
       </section>
-      <section class="guide" id="start" aria-labelledby="start-h">
-        <div class="wrap section">
-          <p class="kicker">Подключение</p>
-          <h2 id="start-h">Начнём с одной вашей кухни</h2>
-          <ol class="launch">
-            <li><span>01</span><h3>Разберём прайс</h3><p>Покажите типовой заказ без данных клиента. Согласуем модули, декоры, доплаты, способ получения заявок и подходящий тариф.</p></li>
-            <li><span>02</span><h3>Сверим расчёт</h3><p>Настрою каталог и покажу рабочую версию. Вместе сравним цену в конфигураторе с вашей сметой на ту же кухню.</p></li>
-            <li><span>03</span><h3>Запустим на сайте</h3><p>После правок размещу конфигуратор по ссылке или на вашем сайте. Проверим путь покупателя. Передам инструкции по работе и восстановлению.</p></li>
-          </ol>
-          <details class="studio-info" id="how"><summary>Какие шаги проходит покупатель</summary>
+      <section id="faq" class="faq" aria-labelledby="faq-h">
+        <div class="wrap section answers">
+          <div>
+            <p class="kicker">Перед запуском</p>
+            <h2 id="faq-h">Частые <em>вопросы</em></h2>
+          </div>
+          <div>
+            <details id="start"><summary>Что нужно для запуска?</summary>
+              <p>Покажите одну смету без данных клиента. Пришлю шаблон для декоров, фотографий, ставок и доплат. Понадобятся логотип и контакты.</p>
+              <p>Согласуем задание, сверим расчёт на вашей кухне и проверим работу после установки. Передам инструкции по обновлению и восстановлению.</p>
+            </details>
+            <details id="gain"><summary>Можно без своего сайта?</summary>
+              <p>Да, конфигуратор можно открыть по отдельной ссылке. С «Базового» встрою его и в существующий сайт. Для 3D нужен браузер с WebGL.</p>
+            </details>
+            <details class="studio-info" id="how"><summary>Какие шаги проходит покупатель</summary>
             <ol class="steps-dark">
               <li><span>01</span><h3>Планировка</h3><p>Прямая, угловая, П-образная кухня или остров. Покупатель указывает длины стен.</p></li>
               <li><span>02</span><h3>Модули</h3><p>Шкафы встают по размерам. Раскладку, мойку и холодильник можно изменить.</p></li>
@@ -341,60 +362,59 @@
               <li><span>05</span><h3>Связь</h3><p>В «Витрине» отправляет проект сам. В старших тарифах оставляет заявку.</p></li>
             </ol>
           </details>
-        </div>
-      </section>
-      <section id="faq" class="section wrap faq" aria-labelledby="faq-h">
-        <div><p class="kicker">Перед стартом</p><h2 id="faq-h">Частые вопросы</h2></div>
-        <div>
-          <details id="gain"><summary>Нужно ли переделывать сайт?</summary><p>Можно дать клиенту отдельную ссылку, например в переписке. Начиная с «Базового» конфигуратор можно встроить в существующий сайт. Он работает в браузере телефона или компьютера, для 3D нужен WebGL. В демо показана вымышленная студия.</p></details>
-          <details id="pain"><summary>Насколько точной будет цена?</summary><p>Расчёт строится по шкафам, материалам, фурнитуре и вашим ставкам. Перед запуском сверим его с вашими сметами. На сайте клиент видит ориентир до замера. Коммуникации, углы, монтаж и нестандартные узлы уточняет мастерская. Перед производством размеры проверяет специалист.</p></details>
-          <details><summary>Что подготовить для запуска?</summary><p>Понадобятся список декоров, фотографии, правила расчёта и доплаты, логотип и контакты. Дам шаблон таблицы. Для приёма заявок согласуем размещение сервера и канал уведомлений. Домен, хостинг и доступы к боту остаются у вас.</p></details>
-          <details><summary>Как обновлять цены и большой каталог?</summary><p>Начать можно с ходовых моделей. «Витрина» включает 20 декоров, «Базовый» — 40, «Расширенный» — 80. В первых двух тарифах цены обновляю я по вашей таблице. В «Расширенном» редактор каталога создаётся при внедрении. Объём свыше лимита и массовую загрузку согласуем отдельно.</p></details>
-          <details><summary>Что с персональными данными?</summary><p>На рабочем сайте заявки хранятся на вашем сервере. До запуска согласуем доступ сотрудников, сроки хранения, текст согласия и вашу политику обработки данных. Выбор Telegram или MAX означает передачу сведений в сторонний сервис. Эту возможность и обязанности оператора мастерская проверяет со своим специалистом.</p></details>
-          <details id="trust"><summary>Что остаётся у мастерской после покупки?</summary><p>Готовая сборка на вашем сайте, ваши данные и инструкции по установке, обновлению и восстановлению. После приёмки и полной оплаты действует бессрочная неисключительная лицензия для одной мастерской на один адрес сайта. Исходники и право перепродажи не передаются. Перенос на другой адрес согласуем по договору.</p></details>
-          <details><summary>Как проходят оплата и приёмка?</summary><p>Договор с ИП или организацией. При покупке 50% оплачиваете при подписании, 30% после показа первой версии, 20% после установки и приёмки. Первую версию могу показать на тестовых декорах.</p><p>Срок в рабочих днях начинается на следующий рабочий день после подписания договора и задания, аванса и получения материалов. Задержки материалов, оплаты или обратной связи сдвигают срок. На приёмку или один список замечаний по заданию даётся пять рабочих дней. Новые функции оцениваем отдельно.</p></details>
-          <details><summary>Что покрывает гарантия?</summary><p>Два месяца с приёмки или с начала рабочего использования, если оно наступило раньше, бесплатно исправляю несоответствия моего кода согласованному заданию. Сбои хостинга, домена, браузера и мессенджеров вне гарантии. Для дальнейших изменений есть разовые работы и сопровождение.</p></details>
+            <details id="pain"><summary>Как считается цена кухни?</summary>
+              <p>По шкафам, материалам, фурнитуре и вашим ставкам. До запуска сравним расчёт с вашей сметой. Итоговую цену мастерская подтвердит после замера.</p>
+            </details>
+            <details><summary>Кто обновляет каталог?</summary>
+              <p>В «Витрине» и «Базовом» я вношу правки по вашей таблице. В «Расширенном» цены и декоры меняете сами. Массовую загрузку согласуем отдельно.</p>
+            </details>
+            <details><summary>Где хранятся заявки?</summary>
+              <p>На сервере мастерской. Согласуем доступ сотрудников, сроки хранения, согласие и политику обработки данных. Telegram и MAX получают данные при отправке уведомлений. Условия передачи мастерская проверяет со своим специалистом.</p>
+            </details>
+            <details id="trust"><summary>Что входит в лицензию и гарантию?</summary>
+              <p>После приёмки и полной оплаты вы получаете бессрочную неисключительную лицензию на одну мастерскую и один адрес сайта. Без исходников и права перепродажи. Перенос согласуем в договоре.</p>
+              <p>Ошибки своего кода исправляю бесплатно два месяца с приёмки или начала использования, если оно раньше. При аренде гарантия действует весь срок. Сбои сторонних сервисов в неё не входят.</p>
+            </details>
+            <details><summary>Как проходят оплата и приёмка?</summary>
+              <p>Договор с ИП или организацией. При покупке 50% при подписании, 30% после показа первой версии, 20% после установки и приёмки.</p>
+              <p>Срок в рабочих днях начинается на следующий рабочий день после подписания договора и задания, внесения аванса и получения материалов. Задержки оплаты, материалов или ответа сдвигают запуск.</p>
+              <p>На приёмку или один список замечаний по заданию даётся пять рабочих дней. Новые функции оцениваем отдельно.</p>
+            </details>
+          </div>
         </div>
       </section>
       <section id="contact" class="contact" aria-labelledby="fin-h">
-        <div class="wrap section contact-grid">
-          <div>
-            <p class="kicker">Связаться с разработчиком</p>
-            <h2 id="fin-h">Обсудим ваш прайс?</h2>
-            <p>Я Ольга, разработчик конфигуратора. Расскажите, как считаете кухни сейчас. Подскажу, какой тариф подойдёт, что можно автоматизировать и сколько будет стоить запуск.</p>
+        <div class="wrap section">
+          <h2 id="fin-h">Покажу на примере <em>вашей кухни</em></h2>
+          <p class="invitation">Я Ольга, автор конфигуратора. Пришлите смету без данных клиента. Вместе сверим расчёт по вашему прайсу.</p>
+          <p id="selected-plan" role="status"></p>
+          <div class="links">
+            <a id="proposal-tg" class="btn light" href="https://t.me/olgas_olg" target="_blank" rel="noopener">Написать в Telegram <span aria-hidden="true">↗</span></a>
+            <a id="proposal-email" class="btn ghost" href="mailto:olgas.olg@mail.ru">olgas.olg@mail.ru <span aria-hidden="true">↗</span></a>
+          </div>
+          <details class="proposal">
+            <summary>Выбрать тариф и посмотреть сообщение</summary>
             <label for="chosen">Что хотите обсудить</label>
             <select id="chosen">
               <option>Помогите выбрать тариф</option><option>Базовый</option><option>Витрина</option><option>Расширенный</option><option>Под ключ</option><option>Аренда · Базовый</option><option>Аренда · Витрина</option>
             </select>
-          </div>
-          <div class="proposal">
-            <p id="selected-plan" role="status">Сообщение для Ольги</p>
-            <p id="draft" tabindex="0">Здравствуйте, Ольга! Хочу обсудить 3D-конфигуратор для нашей мастерской. Можем разобрать пример одной кухни по нашему прайсу?</p>
-            <div class="links">
-              <a id="proposal-tg" class="btn primary" href="https://t.me/olgas_olg" target="_blank" rel="noopener">Обсудить в Telegram <span aria-hidden="true">↗</span></a>
-              <a id="proposal-email" class="btn plain" href="mailto:olgas.olg@mail.ru">Написать на почту</a>
-            </div>
+            <p id="draft" tabindex="0">Здравствуйте, Ольга! Хочу посмотреть, как 3D-конфигуратор рассчитает кухню по прайсу нашей мастерской. Когда можно обсудить?</p>
             <button id="copy-draft" type="button" class="text-link">Скопировать сообщение</button>
             <span id="copy-status" role="status"></span>
-            <p class="note">Откроется черновик. Вы сможете изменить его перед отправкой.</p>
-          </div>
+          </details>
         </div>
       </section>
     </main>
-
-
-    <footer class="wrap foot">
-      <div>
-        <p class="brand">Кухни строят планы</p>
-        <p>Данные кухни в демо вымышлены.</p>
-      </div>
-      <div>
-        <p>olgas.olg@mail.ru</p>
-        <p>Telegram: @olgas_olg</p>
-      </div>
-      <div>
-        <p>Сажина Ольга Александровна, самозанятая (налог на профессиональный доход)</p>
-        <p class="fine"><a href="/kuhni-stroyat-plany-demo/politika/">Политика обработки персональных данных (демо)</a></p>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <a href="/kuhni-stroyat-plany-demo/">Кухни строят планы ↗</a>
+          <p>Демо не отправляет заявки.</p>
+        </div>
+        <div>
+          <p>Сажина Ольга Александровна, самозанятая (налог на профессиональный доход)</p>
+          <a href="/kuhni-stroyat-plany-demo/politika/">Политика обработки персональных данных</a>
+        </div>
       </div>
     </footer>
 
