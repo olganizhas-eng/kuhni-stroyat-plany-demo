@@ -1,17 +1,22 @@
 <!doctype html>
 <html lang="ru">
   <head>
-    <!-- 3D-конфигуратор кухонь © 2026 Сажина Ольга Александровна (технический идентификатор: olganizhas-eng; t.me/olgas_olg, olgas.olg@mail.ru). Все права на оригинальный код защищены. Сборка demo-2026-11-14 для: демо. Лицензия на использование только на указанных сайтах; копирование, изменение и передача нашей разработки третьим лицам запрещены. Сторонние компоненты — на условиях своих лицензий. -->
+    <!-- 3D-конфигуратор кухонь © 2026 Сажина Ольга Александровна (технический идентификатор: olganizhas-eng; t.me/olgas_olg, olgas.olg@mail.ru). Все права на оригинальный код защищены. Сборка demo-2026-12-27 для: демо. Лицензия на использование только на указанных сайтах; копирование, изменение и передача нашей разработки третьим лицам запрещены. Сторонние компоненты — на условиях своих лицензий. -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Кухни строят планы — у вашей кухни большие планы</title>
     <meta name="description" content="У вашей кухни большие планы, а у вас полная свобода их менять. Собирайте кухню из модулей, примеряйте фасады и смотрите результат в 3D." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Кухни строят планы — у вашей кухни большие планы" />
+    <meta property="og:description" content="У вашей кухни большие планы, а у вас полная свобода их менять. Собирайте кухню из модулей, примеряйте фасады и смотрите результат в 3D." />
+    <meta property="og:image" content="https://olganizhas-eng.github.io/kuhni-stroyat-plany-demo/landing/looks/l_shaped-kashemir.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#1f2430" />
     <link rel="icon" type="image/svg+xml" href="/kuhni-stroyat-plany-demo/favicon.svg" />
-    <script type="module" crossorigin src="/kuhni-stroyat-plany-demo/assets/main-CbQInMZz.js"></script>
+    <script type="module" crossorigin src="/kuhni-stroyat-plany-demo/assets/main-C9nSpdYW.js"></script>
     <link rel="modulepreload" crossorigin href="/kuhni-stroyat-plany-demo/assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="stylesheet" crossorigin href="/kuhni-stroyat-plany-demo/assets/landing-BdGROljT.css">
-    <script>
+    <link rel="stylesheet" crossorigin href="/kuhni-stroyat-plany-demo/assets/landing-LafybFWs.css">
+  <link rel="canonical" href="https://olganizhas-eng.github.io/kuhni-stroyat-plany-demo/" /><meta property="og:url" content="https://olganizhas-eng.github.io/kuhni-stroyat-plany-demo/" />  <script>
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
     for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
     k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
@@ -21,7 +26,7 @@
   <noscript><div><img src="https://mc.yandex.ru/watch/113219206" style="position:absolute;left:-9999px" alt=""></div></noscript>
   </head>
   <body>
-    <div class="demo-note">Демо-сайт: студия, телефоны и адрес вымышлены. Конфигуратор настоящий, но заявки никуда не отправляются.</div>
+    <div class="demo-note">Демо вымышленной студии. Заявки остаются в вашем браузере.</div>
 
     <header class="top">
       <a class="logo" href="/kuhni-stroyat-plany-demo/" aria-label="Кухни строят планы — на главную"><span class="logo-mark" aria-hidden="true"></span>Кухни строят планы</a>
@@ -33,7 +38,7 @@
         <a href="#questions">Вопросы</a>
         <a href="/kuhni-stroyat-plany-demo/dlya-masterskoy/">Для мастерских</a>
       </nav>
-      <a class="btn btn-small" href="/kuhni-stroyat-plany-demo/configurator/">Собрать кухню</a>
+      <a class="btn btn-small" data-open-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir">Собрать кухню</a>
     </header>
 
     <main>
@@ -43,8 +48,9 @@
           <h1 id="h1"><span class="w" style="--i:0">У</span> <span class="w" style="--i:1">вашей</span> <span class="w" style="--i:2">кухни</span> <span class="w" style="--i:3">большие</span> <span class="w" style="--i:4">планы.</span></h1>
           <p class="lead">А у вас — полная свобода их менять. Собирайте кухню из модулей, примеряйте фасады и смотрите результат в 3D.</p>
           <div class="cta">
-            <a class="btn" href="/kuhni-stroyat-plany-demo/configurator/">Собрать свою кухню</a>
+            <a class="btn" data-open-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir">Собрать свою кухню</a>
             <a class="btn btn-ghost" href="#price">Сколько это стоит</a>
+            <a hidden id="continue-project" class="cap-link" href="/kuhni-stroyat-plany-demo/configurator/">Продолжить сохранённую кухню</a>
           </div>
         </div>
         <figure class="scene">
@@ -95,7 +101,7 @@
             <p>В рабочей версии сервер студии пересчитывает цену по её каталогу и присылает сообщение в Telegram или MAX с составом кухни. В этом демо заявка никуда не уходит: форма только показывает, как это выглядит.</p>
           </li>
         </ol>
-        <p class="more"><a class="btn" href="/kuhni-stroyat-plany-demo/configurator/">Попробовать на своей кухне</a></p>
+        <p class="more"><a class="btn" data-open-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir">Попробовать на своей кухне</a></p>
       </section>
 
       <section class="block block-ink" id="price" aria-labelledby="price-h">
@@ -177,7 +183,7 @@
 
       <section class="final" aria-labelledby="fin-h">
         <h2 id="fin-h">Две минуты, и ваша кухня уже на экране</h2>
-        <a class="btn" href="/kuhni-stroyat-plany-demo/configurator/">Собрать свою кухню</a>
+        <a class="btn" data-open-project href="/kuhni-stroyat-plany-demo/configurator/?form=l_shaped&amp;look=kashemir">Собрать свою кухню</a>
       </section>
     </main>
 

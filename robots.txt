@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /kuhni-stroyat-plany-demo/
+Sitemap: https://olganizhas-eng.github.io/kuhni-stroyat-plany-demo/sitemap.xml
